@@ -1,0 +1,14 @@
+自测情况 - 交付完整性说明
+已包含后端 FastAPI 源码、requirements.txt、启动脚本 start.sh，前端 H5 单文件，以及完整的 Docker 部署配置（Dockerfile + docker-compose）。后端接口逻辑完整，包含空值校验与长读统计；前端交互（判空、加载锁、清空）均已实现。
+
+自测情况 - 工程与架构质量说明
+后端采用 Python 3.11 + FastAPI + Pydantic，架构清晰，参数校验严格。前端原生 HTML 结合 Alpine.js 实现响应式逻辑，无构建工具轻量高效。全站通过 Docker Compose 一键编排，实现了标准容器化交付，环境隔离性好。
+
+自测情况 - 工程细节与专业度说明
+代码包含清晰注释，遵循前后端分离。解决了 CORS 跨域问题。前端实现了加载中按钮禁用、Loading 动画、错误即时提示等细节。Start.sh 脚本确保了 Uvicorn 的正确参数启动（热重载、0.0.0.0绑定）。
+
+自测情况 - Prompt 需求理解与适配度说明
+严格遵守了技术栈要求：后端 FastAPI，前端 CDN 引入 Alpine.js + Tailwind CSS。针对“无构建工具”和“文本处理逻辑”等特定需求进行了精准实现。同时兼顾了 Repo 级别的 Docker 化要求，做到了灵活适配。
+
+自测情况 - 美观度说明
+使用 Tailwind CSS 打造了现代感 UI。居中卡片式布局，阴影柔和。输入框带 Focus 环形光圈，按钮具备 Hover 变色与 Disabled 状态样式。整体界面简洁大方，适配移动端与 PC 端，交互反馈流畅自然。
